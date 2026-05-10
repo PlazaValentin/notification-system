@@ -1,0 +1,8 @@
+POST http://localhost:5146/notifications
+Content-Type: application/json
+
+{
+  "userId": "u1",
+  "type": "email",
+  "message": "hello from .http file"
+}

@@ -1,0 +1,54 @@
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# Test results & coverage
+**/TestResults/
+**/coverage*
+*.coverage
+*.coveragexml
+
+# IDE / tooling
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Rider
+.idea/
+*.sln.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment overrides
+.env
+.env.*
+!.env.example
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Roslyn / source generators
+*.received.*
+*.received.cs
+
+# Misc
+*.swp
+*.tmp
